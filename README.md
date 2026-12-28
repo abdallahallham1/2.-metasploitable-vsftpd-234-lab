@@ -11,9 +11,8 @@ A controlled penetration-testing exercise demonstrating the identification and e
 
 ## Repository Contents
 
-- [`REPORT.pdf`](REPORT.pdf) - formatted lab report.
-- [`REPORT.md`](REPORT.md) - full Markdown version of the report.
-- [`evidence/`](evidence/) - folder for terminal screenshots you add before publishing.
+- [`REPORT_1.pdf`](REPORT_1.pdf) - formatted lab report.
+- [`REPORT.md`](REPORT.md) - detailed Markdown report and technical findings.
 
 ## Lab Scope
 
